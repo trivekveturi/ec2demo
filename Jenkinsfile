@@ -49,6 +49,7 @@ pipeline {
                        mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
                        -Dsonar.projectKey=ec2demo \
                        -Dsonar.projectName=ec2demo
+                       -Dsonar.host.url=http://172.31.32.43:9000
                     '''
                 }
             }
