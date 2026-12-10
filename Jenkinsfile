@@ -46,9 +46,9 @@ pipeline {
                 withSonarQubeEnv('SonarQube') {
 
                     sh '''
-                        mvn sonar:sonar \
-                        -Dsonar.projectKey=ec2demo \
-                        -Dsonar.projectName=ec2demo
+                       mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
+                       -Dsonar.projectKey=ec2demo \
+                       -Dsonar.projectName=ec2demo
                     '''
                 }
             }
