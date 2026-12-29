@@ -19,6 +19,8 @@ RUN npm run build
 # Stage 2: Serve application using Nginx
 FROM nginx:alpine
 
+RUN apk upgrade --no-cache
+
 # Copy production build files
 COPY --from=build /app/dist /usr/share/nginx/html
 
